@@ -24,17 +24,15 @@ export function Providers({ children }: ProvidersProps) {
                 if (status >= 400 && status < 500) return false
               }
               return failureCount < 3
-            },
-          },
-        },
+            }
+          }
+        }
       })
   )
 
   return (
     <QueryClientProvider client={queryClient}>
-      <JotaiProvider>
-        {children}
-      </JotaiProvider>
+      <JotaiProvider>{children}</JotaiProvider>
     </QueryClientProvider>
   )
 }
