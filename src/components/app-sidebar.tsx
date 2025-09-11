@@ -3,7 +3,7 @@
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 import { Badge } from '@/components/ui/badge'
 import { Sidebar, SidebarContent, SidebarFooter, SidebarGroup, SidebarGroupContent, SidebarGroupLabel, SidebarHeader, SidebarMenu, SidebarMenuButton, SidebarMenuItem } from '@/components/ui/sidebar'
-import { BarChart3, CreditCard, Home, Lightbulb, Settings } from 'lucide-react'
+import { BarChart3, CreditCard, Home, Lightbulb, Settings, Wallet } from 'lucide-react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
@@ -18,6 +18,11 @@ const items = [
     title: 'Giao dịch',
     url: '/transactions',
     icon: CreditCard
+  },
+  {
+    title: 'Ví tiền',
+    url: '/wallets',
+    icon: Wallet
   },
   {
     title: 'Báo cáo',
